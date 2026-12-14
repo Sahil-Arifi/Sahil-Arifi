@@ -18,6 +18,8 @@ I also work on a [local research application](https://sahilarifi.com/work/ethmoi
 
 A separate [public DICOM conversion pilot](https://github.com/Sahil-Arifi/ethmoid-complexity-pipeline) covers DICOM-to-NIfTI conversion, independent geometry and HU checks, and synthetic tests. It does not contain the review app.
 
+One of my first web projects is [Harmony](https://sahil-arifi.github.io/Harmony/), a keyboard toy that turns key presses into sounds and animated circles.
+
 ## Source in progress
 
 [Opal Music Desktop](https://github.com/Sahil-Arifi/opal-music-desktop) is an unofficial Electron/React interface for YouTube Music. The public repository is a source snapshot; macOS build, sign-in, and playback are unverified. The [validation note](https://github.com/Sahil-Arifi/opal-music-desktop/blob/main/PUBLICATION.md) records what was checked.
